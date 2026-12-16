@@ -1,0 +1,12 @@
+-- data explorting
+USE DataWarehouse_analysing;
+-- Explore all object
+
+SELECT * FROM INFORMATION_SCHEMA.TABLES;
+
+
+-- EXPLORITION COLUMNS NAMES AND TYPES
+
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS;
+
+
